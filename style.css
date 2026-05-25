@@ -1,0 +1,489 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f5f1e8;   /* DARK BROWN GOLD THEME */
+  color:#ffbb00;
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+header{
+  background:#f5f1e8;
+  padding:50px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+ 
+}
+
+
+
+/* LOGO */
+
+.logo{
+  position:absolute;
+  left:20px;
+}
+
+.logo img{
+  width:250px;      /* BIG LOGO */
+  height:250px;
+  object-fit:contain;
+}
+
+header h1{
+  font-size:80px;
+  color:#f44352;
+  font-weight:bold;
+  letter-spacing:4px;
+}
+
+header{
+  background:#ffbb00;
+  padding:70px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+
+  border-bottom:3px solid #ffbb00;   /* FULL LINE */
+}
+
+/* HERO */
+
+.hero{
+  height:420px;
+  background:url("biriyani.jpg") center/cover no-repeat;
+}
+
+.overlay{
+  width:100%;
+  height:100%;
+  background:#f5f1e8(0,0,0,0.55);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+/* PARA BIG */
+
+.overlay p{
+  color:rgb(232, 14, 14);
+  font-size:34px;     /* BIG PARA */
+  line-height:1.8;
+  text-align:center;
+  max-width:900px;
+}
+
+/* SOCIAL SECTION */
+
+.social-section{
+  width:30%;
+  margin:auto;
+  padding:50px 0;
+}
+
+/* 4 BOX ATTACHED */
+
+.social-row{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:0;                 /* NO GAP */
+}
+
+/* BOX */
+
+.social-box{
+  background:#2b1d0e;
+  border:1px solid #ffbb00;
+  height: 320px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  transition:0.10s;
+}
+
+/* HOVER */
+
+.social-box:hover{
+  background:#ede3c8;
+  box-shadow:0 0 20px rgba(255,215,0,0.3);
+}
+
+/* LOGO */
+
+.social-logo{
+  width:150px;
+  height:150px;
+  object-fit:contain;
+  margin-bottom:20px;
+}
+
+/* TEXT */
+
+.social-box h3{
+  color:#ffbb00;
+  font-size:34px;
+  letter-spacing:2px;
+}
+
+/* ANNIVERSARY */
+
+.anniversary{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.anniversary h2{
+  color:#ffbb00;
+  font-size:34px;
+  margin-bottom:30px;
+}
+
+.anniv-video{
+  width:90%;
+  max-width:850px;
+  display:block;
+  margin:auto;
+  border-radius:20px;
+  border:2px solid #ffbb00;
+  box-shadow:0 0 25px rgba(255,215,0,0.3);
+}
+
+.anniversary p{
+  color:rgb(232, 14, 14);
+  margin:30px auto;
+  width:90%;
+  max-width:800px;
+  font-size:34px;
+  line-height:1.7;
+  text-align:center;
+}
+
+/* DISH IMAGES SMALL */
+
+.slider-section{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:50px 0;
+}
+
+/* BIG IMAGE BOX */
+
+.slider-container{
+  width:95%;
+  max-width:700px;
+  height:600px;
+  position:relative;
+  margin:auto;
+  border-radius:25px;
+  border:3px solid #ffbb00;
+
+  background:transparent;   /* REMOVE BACKGROUND */
+}
+
+/* FULL IMAGE */
+
+.slide{
+  width:100%;
+  height:100%;
+  object-fit:contain;   /* FULL IMAGE SHOW */
+  background:#2b1d0e;
+  border-radius:25px;
+  border:2px solid #f5c542;
+  display:none;
+  box-shadow:0 0 25px rgba(255,215,0,0.3);
+  background:none; 
+}
+
+.slide.active{
+  display:block;
+}
+
+/* NEXT PREVIOUS BUTTON */
+
+.prev,
+.next{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(0,0,0,0.7);
+  color:#f5c542;
+  border:none;
+  width:60px;
+  height:60px;
+  font-size:35px;
+  cursor:pointer;
+  border-radius:50%;
+  z-index:10;
+}
+
+/* LEFT */
+
+.prev{
+  left:-100px;
+}
+
+/* RIGHT */
+
+.next{
+  right:-100px;
+}
+
+/* HOVER */
+
+.prev:hover,
+.next:hover{
+  background:rgb(232, 14, 14);
+  color:#f5f1e8;
+}
+/* MAP */
+
+.map-section{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.map-section h2{
+  font-size:36px;
+  margin-bottom:25px;
+}
+
+.map-section p{
+  color:rgb(232, 14, 14);
+  font-size:22px;
+  line-height:1.8;
+  margin-bottom:30px;
+   font-weight:bold;
+}
+
+.map-btn{
+  background:#f5c542;
+  color:black;
+  padding:14px 35px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.map-btn:hover{
+  background:rgb(232, 14, 14);
+   
+}
+
+/* CONTACT */
+
+/* CONTACT */
+
+.contact{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.contact h2{
+  font-size:36px;
+  margin-bottom:30px;
+  color:rgb(232, 14, 14);
+}
+
+/* RED NUMBER BUTTON */
+
+.call-btn{
+  display:block;
+  margin:18px auto;
+  font-size:32px;
+  font-weight:bold;
+  color:red;              /* RED COLOR */
+  text-decoration:none;
+  transition:0.3s;
+}
+
+/* HOVER */
+
+.call-btn:hover{
+  color:#ffbb00;
+}
+
+/* OWNER COUNTER */
+
+#owner-counter{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#2b1d0e;
+  color:#ffbb00;
+  padding:12px 20px;
+  border:2px solid #ffbb00;
+  border-radius:12px;
+  font-size:18px;
+  font-weight:bold;
+  z-index:9999;
+  box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+/* HEADER */
+
+header{
+  padding:25px 10px;
+  flex-direction:column;
+}
+
+/* LOGO */
+
+.logo{
+  position:static;
+  margin-bottom:10px;
+}
+
+.logo img{
+  width:110px;
+  height:110px;
+}
+
+/* HOTEL NAME */
+
+header h1{
+  font-size:32px;
+  text-align:center;
+  line-height:1.4;
+}
+
+/* HERO */
+
+.hero{
+  height:250px;
+}
+
+.overlay p{
+  font-size:18px;
+  line-height:1.6;
+  padding:10px;
+}
+
+/* SOCIAL SECTION */
+
+.social-section{
+  width:95%;
+}
+
+/* 2 X 2 BOX */
+
+.social-row{
+  grid-template-columns:repeat(2,1fr);
+}
+
+/* BOX */
+
+.social-box{
+  height:140px;
+}
+
+/* SOCIAL LOGO */
+
+.social-logo{
+  width:55px;
+  height:55px;
+  margin-bottom:10px;
+}
+
+/* TEXT */
+
+.social-box h3{
+  font-size:13px;
+  text-align:center;
+}
+
+/* VIDEO */
+
+.anniversary h2{
+  font-size:24px;
+}
+
+.anniv-video{
+  width:100%;
+}
+
+.anniversary p{
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* IMAGE SLIDER */
+
+.slider-container{
+  width:100%;
+  max-width:100%;
+  height:260px;
+}
+
+/* IMAGE */
+
+.slide{
+  object-fit:contain;
+}
+
+/* BUTTON */
+
+.prev,
+.next{
+  width:45px;
+  height:45px;
+  font-size:24px;
+}
+
+/* LEFT */
+
+.prev{
+  left:5px;
+}
+
+/* RIGHT */
+
+.next{
+  right:5px;
+}
+
+/* MAP */
+
+.map-section h2{
+  font-size:24px;
+}
+
+.map-section p{
+  font-size:16px;
+  line-height:1.6;
+}
+
+.call-btn{
+    font-size:22px;
+  }
+
+}
+
+ #owner-counter{
+    font-size:14px;
+    padding:10px 15px;
+  }
+
+
+
+
+
